@@ -1,1 +1,1 @@
-# hexlet-go
+# hexlet-goМой проект на Go
